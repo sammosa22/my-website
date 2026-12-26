@@ -1,1 +1,64 @@
-﻿
+﻿====================================================================
+DEVOPS TEAM - OFFICE & WORKFLOW PROTOCOL
+====================================================================
+
+1. DAILY STANDUP
+   Attend the daily sync at 09:30 AM. Share yesterday's progress, 
+   today's priorities, and any active blockers.
+
+2. TICKET-DRIVEN WORK
+   Do not start infrastructure changes or feature work without an 
+   assigned ticket in the issue tracker.
+
+3. REPOSITORY HYGIENE
+   Pull the latest changes from the main branch before creating a 
+   new feature or fix branch.
+
+4. INFRASTRUCTURE AS CODE (IaC)
+   Make all cloud and server configuration changes via code (e.g., 
+   Terraform, Ansible). Never apply manual hotfixes in production.
+
+5. SECRETS & CREDENTIALS
+   Never commit API keys, passwords, or .env files to Git. Store 
+   all secrets exclusively in the team's approved vault.
+
+6. PEER CODE REVIEWS
+   Every Pull/Merge Request requires approval from at least one 
+   other DevOps engineer before merging.
+
+7. AUTOMATED PIPELINE CHECKS
+   Ensure all CI/CD linters, security scans, and automated tests 
+   pass before requesting a code review.
+
+8. STAGING VALIDATION
+   Deploy and verify all infrastructure and pipeline updates in the 
+   staging environment prior to production rollout.
+
+9. DEPLOYMENT WINDOWS
+   Avoid deploying major production changes after 03:00 PM on 
+   Fridays or right before public holidays.
+
+10. DEPLOYMENT ANNOUNCEMENTS
+    Post a notice in the #deployments channel before starting and 
+    immediately after completing a production release.
+
+11. INCIDENT RESPONSE
+    If a critical alert fires, acknowledge it within 10 minutes and 
+    open a dedicated incident thread for coordination.
+
+12. ON-CALL HANDOVER
+    Conduct a brief status handover when transitioning on-call 
+    responsibilities, highlighting ongoing alerts or maintenance.
+
+13. BLAMELESS POST-MORTEMS
+    Document root causes and preventive action items within 48 hours 
+    after resolving any major production outage.
+
+14. DOCUMENTATION UPDATES
+    Update runbooks, architecture diagrams, and READMEs as part of 
+    the ticket—never as an optional afterthought.
+
+15. OFFICE FOCUS & COMMUNICATION
+    Respect "Do Not Disturb" statuses or headphones during deep-work 
+    blocks; use asynchronous chat for non-urgent questions.
+====================================================================
